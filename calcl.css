@@ -1,0 +1,128 @@
+*{
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: rgb(24, 19, 19);
+    color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin: 50px;
+.calapp{
+    width: 420px;
+
+}
+.nevication{
+    
+}
+    
+ul{
+    margin: 0;
+    padding: 5px;
+    display: flex;
+    justify-content: space-around;
+    align-items: end;
+
+}
+
+
+ ul>nth-child(2){
+       margin-right:0;
+       font width: bold;
+       font: size 25px;
+    }
+li{
+    list-style: none;
+
+}
+a{
+    text-decoration: none;
+    color: white;
+}
+
+
+p{
+    display: flex;
+    justify-comtent:space around;
+    width: 60px;
+}
+.toggle-bar{
+    width: 62px;
+    background-color: #252c46;
+    border-radius: 30px;
+    position: relative;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-around;
+    margin: 1px;
+    gap: 6px;
+    
+}
+input[type="radio"]{
+    display: none;
+
+}
+.circle{
+    position: absolute;
+    width: 15px;
+    height: 15px;
+    background-color: #f56d5c;
+    transform: translateY(-50);
+    left: 10px;
+    border-radius: 50%;
+
+}
+label{
+    width: 10px;
+    height: 15px;
+    
+}
+#output{
+    width: 100%;
+    height: 80px;
+    font-size: 32px;
+    text-align: right;
+    padding: 2px;
+    background-color: #181f32;
+    color: white;
+    border: none;
+    border-radius: 9px;
+    margin: top:20px;
+}
+.keypad{
+    width: 420px;
+    background-color: #252d44;
+    margin:10px;
+    padding: 10px;
+
+}
+.button-line{
+    display: flex;
+    
+    width: 100%;
+    justify-content: space-between;
+    gap: 5px;
+
+}
+.button{
+    background-color: #ac9174;
+    flex-grow: 1;
+    margin: 10px;
+    width: 30px;
+    height: 50px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 30px;
+
+}
+.button:hover{
+    background-color: #384664;
+    color: wheat;
+}
+.button:active{
+    background-color: #05c926;
+}
